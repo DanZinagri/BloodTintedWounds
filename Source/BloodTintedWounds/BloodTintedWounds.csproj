@@ -11,8 +11,8 @@
 		<Nullable>disable</Nullable>
 		<DebugType>embedded</DebugType>
 		<!-- Point these at your own installs if they live somewhere else. -->
-		<RimWorldDir>E:\SteamLibrary\steamapps\common\RimWorld</RimWorldDir>
-		<VEFDir>E:\SteamLibrary\steamapps\workshop\content\294100\2023507013\1.7\Assemblies</VEFDir>
+		<RimWorldDir>D:\SteamLibrary\steamapps\common\RimWorld</RimWorldDir>
+		<VEFDir>D:\SteamLibrary\steamapps\workshop\content\294100\2023507013\1.7\Assemblies</VEFDir>
 		<OutputPath>..\..\1.7\Assemblies\</OutputPath>
 	</PropertyGroup>
 
